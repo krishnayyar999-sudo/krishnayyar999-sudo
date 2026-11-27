@@ -1,5 +1,5 @@
 ### Hi, I'm Krish Nayyar 👋
-**B.Tech Computer Science & Engineering (`2028`) · Guru Nanak Dev University, Amritsar**
+**B.Tech Computer Science & Engineering (`2029`) · Guru Nanak Dev University, Amritsar**
 
 I build applied AI systems, NLP pipelines, and cloud-deployed developer tools—focusing on **Python**, **C++**, **Machine Learning**, and serverless cloud architectures.
 
